@@ -23,4 +23,19 @@ create table `users_roles` (
     key `role_fk_idx` (`role_id`),
     constraint `user_fk` foreign key (`user_id`) references `user` (`id`) on delete cascade
 );
+
+create table `item` (
+	id bigint not null auto_increment,
+    name varchar(255) not null,
+    description varchar(255) not null,
+    originalPrice float,
+    currentBid float,
+    primary key (id)
+);
+
+create table `bid` (
+	id bigint not null auto_increment,
+    amount float,
+    primary key (id)
+);
 ```
