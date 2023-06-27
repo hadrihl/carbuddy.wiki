@@ -17,3 +17,9 @@
 ### Manage Users page
 
 ![manage-users](https://i.postimg.cc/XNxYNwv6/ezgif-com-video-to-gif-1.gif)
+
+## Auction
+
+## bid item 
+
+## time duration of item in an auction
