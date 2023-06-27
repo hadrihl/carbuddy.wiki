@@ -1,3 +1,15 @@
-### Manage Users
+### Items page
+
+![items-page](https://i.postimg.cc/9F8P9RJv/ezgif-com-video-to-gif-2.gif)
+
+### Add New Item 
+
+![add-item](https://i.postimg.cc/sf9xqkWm/ezgif-com-video-to-gif-3.gif)
+
+### Manage Item
+
+![manage-item]()
+
+### Manage Users page
 
 ![manage-users](https://i.postimg.cc/XNxYNwv6/ezgif-com-video-to-gif-1.gif)
