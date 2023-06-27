@@ -6,9 +6,13 @@
 
 ![add-item](https://i.postimg.cc/sf9xqkWm/ezgif-com-video-to-gif-3.gif)
 
-### Manage Item
+### Update Item
 
-![manage-item]()
+![update-item](https://i.postimg.cc/xTZ2456g/ezgif-com-video-to-gif-4.gif)
+
+### Delete Item
+
+![delete-item](https://i.postimg.cc/PxZWgdsK/ezgif-com-video-to-gif-5.gif)
 
 ### Manage Users page
 
