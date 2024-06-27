@@ -133,3 +133,15 @@ public class UserServiceTest {
 ```
 
 This test class covers all the methods in your UserService class, mocking the dependencies and verifying the behavior of each method. Make sure to have the necessary dependencies for JUnit and Mockito in your `pom.xml`or build file to run these tests successfully.
+
+## `@mock` vs `@InjectMocks`
+
+`@Mock` and `@InjectMocks` serve different purposes:
+
+### `@Mock`
+- Purpose: Creates a mock instance of a class or interface. This mock object can be used to stub methods and verify interactions.
+- Usage: Typically used to create mock objects for the dependencies of the class under test.
+
+### `@InjectMocks`
+- Purpose: Creates an instance of the class under test and injects the mock instances created with @Mock (or Mockito.mock()) into it.
+- Usage: Used to create and initialize the instance of the class being tested, ensuring its dependencies are mocked and injected automatically.
