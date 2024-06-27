@@ -145,3 +145,60 @@ This test class covers all the methods in your UserService class, mocking the de
 ### `@InjectMocks`
 - Purpose: Creates an instance of the class under test and injects the mock instances created with @Mock (or Mockito.mock()) into it.
 - Usage: Used to create and initialize the instance of the class being tested, ensuring its dependencies are mocked and injected automatically.
+
+### How they work together
+
+When you use @InjectMocks, Mockito will scan the instance of the class under test (in this case, UserService) and inject the mocks (annotated with @Mock) into it. This is useful for setting up your test environment without having to manually inject dependencies.
+
+```java
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.extension.ExtendWith;
+import org.mockito.InjectMocks;
+import org.mockito.Mock;
+import org.mockito.junit.jupiter.MockitoExtension;
+
+import static org.mockito.Mockito.*;
+import static org.junit.jupiter.api.Assertions.*;
+
+@ExtendWith(MockitoExtension.class)
+public class UserServiceTest {
+
+    @Mock
+    private UserRepository userRepository; // Mocking UserRepository
+
+    @Mock
+    private RoleRepository roleRepository; // Mocking RoleRepository
+
+    @InjectMocks
+    private UserService userService; // Injecting mocks into UserService
+
+    @BeforeEach
+    void setUp() {
+        // Initialization before each test
+    }
+
+    @Test
+    void testGetUserById() {
+        User user = new User();
+        user.setId(1L);
+        user.setUsername("testuser");
+
+        when(userRepository.findById(1L)).thenReturn(Optional.of(user));
+
+        User result = userService.getUserById(1L);
+        assertEquals("testuser", result.getUsername());
+    }
+}
+```
+
+This combination simplifies the setup of unit tests by automating the injection of dependencies, ensuring your class under test is correctly initialized with mocked dependencies.
+
+## How to Run
+
+You can run/execute JUnit unit tests in several ways, depending on your development environment and preferences. Some common options:
+- IDE: Right-click options to run individual tests, classes, or packages.
+- Maven: Use mvn test command.
+- Gradle: Use ./gradlew test command.
+- JUnit Platform Console: Use java -jar junit-platform-console-standalone-x.y.z.jar.
+- Build Script: Create a custom script to run tests.
