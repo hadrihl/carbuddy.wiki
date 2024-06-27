@@ -2,7 +2,7 @@
 
 Risk-Based Testing (RBT) is a testing approach that prioritizes the tests of features and functionalities based on the risk of their failure and the impact of such failures. This approach ensures that the most critical parts of your application are tested thoroughly, and resources are used efficiently. This is a guide on how to apply RBT to your Spring Boot project:
 
-## identify Risks
+## Identify Risks
 
 ### Gather Requirements and Understand the System:
 - Understand the requirements of your Spring Boot project.
